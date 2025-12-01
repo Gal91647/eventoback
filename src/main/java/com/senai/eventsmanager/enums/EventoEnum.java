@@ -4,8 +4,10 @@ public enum EventoEnum {
     CONGRESSO,
     TREINAMENTO,
     WORKSHOP,
-    IMERSÃO,
-    REUNIÃO,
+    IMERSAO,
+    REUNIAO,
     HACKATON,
-    STARTUP
+    STARTUP,
+    PALESTRA,
+    CURSO
 }

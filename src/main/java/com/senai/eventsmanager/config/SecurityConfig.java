@@ -25,12 +25,13 @@ public class SecurityConfig {
     public SecurityFilterChain filterChain(HttpSecurity http) throws Exception{
         http.csrf(csrf -> csrf.disable())
             .authorizeHttpRequests(auth -> auth
-                .requestMatchers(HttpMethod.POST, "/api/v1/usuario").permitAll()
-                .requestMatchers(HttpMethod.POST, "/api/v1/auth/**").permitAll()
-                
-            
-            
-                .anyRequest().authenticated()
+//                .requestMatchers(HttpMethod.POST, "/api/v1/usuario").permitAll()
+//                .requestMatchers(HttpMethod.POST, "/api/v1/auth/**").permitAll()
+//
+//                //.requestMatchers("**").permitAll() //
+//                .requestMatchers("/v3/api-docs/**", "/swagger-ui/**", "/swagger-ui.html").permitAll()
+//
+                .anyRequest().permitAll()
             ).sessionManagement(
                 session -> session.sessionCreationPolicy(SessionCreationPolicy.STATELESS)
             );
